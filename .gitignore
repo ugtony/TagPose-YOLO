@@ -1,0 +1,14 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+
+# Data & Output
+datasets/
+runs/
+*.pt
+*.onnx
+
+# System
+.DS_Store
+Thumbs.db

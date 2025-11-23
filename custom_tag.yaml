@@ -1,0 +1,12 @@
+path: ./datasets/tag_project  # 資料集根目錄
+train: images/train           # 訓練集
+val: images/val               # 驗證集
+
+names:
+  0: rect_tag                 # 類別名稱
+
+# Keypoints 設定: [4個點, 每個點3維(x,y,visible)]
+kpt_shape: [4, 3]
+
+# 翻轉索引 (左上0, 右上1, 右下2, 左下3) -> 左右翻轉時 0<->1, 3<->2
+flip_idx: [1, 0, 3, 2]
